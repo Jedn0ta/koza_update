@@ -1,4 +1,4 @@
-# Koza Zahradník — aktualizace
+# Trpaslík — aktualizace
 
 Odsud si aplikace stahuje novou verzi sama sebe. V Nastavení je tlačítko
 **Aktualizovat**: aplikace se podívá do `verze.json`, a když je tam vyšší
@@ -15,14 +15,14 @@ Odsud si aplikace stahuje novou verzi sama sebe. V Nastavení je tlačítko
 
 ```json
 {
-  "cislo": 42,
-  "verze": "v4.2 · 28. 10. 2026",
+  "cislo": 50,
+  "verze": "v5.0 · 7. 12. 2026",
   "soubor": "index.html",
   "popis": "Krátce, co je nového. Tohle se ukáže uživateli."
 }
 ```
 
-`cislo` je celé číslo `major*10 + minor` — v4.2 je `42`. Aktualizace se
+`cislo` je celé číslo `major*10 + minor` — v5.0 je `50`. Aktualizace se
 nabídne jen tehdy, když je vyšší než číslo běžící verze. Totéž číslo musí
 být v `index.html` (`const CISLO_VERZE`).
 
@@ -40,4 +40,4 @@ být v `index.html` (`const CISLO_VERZE`).
   a mít rozumnou velikost. Když se nová verze třikrát po sobě nerozjede,
   telefon se sám vrátí k verzi zabudované v APK.
 
-Zdroják aplikace: [Jedn0ta/KozaZahradnik](https://github.com/Jedn0ta/KozaZahradnik)
+Zdroják: [Jedn0ta/KozaZahradnik](https://github.com/Jedn0ta/KozaZahradnik)
