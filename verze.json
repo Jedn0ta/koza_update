@@ -1,6 +1,6 @@
 {
-  "cislo": 92,
-  "verze": "9.2",
+  "cislo": 93,
+  "verze": "9.3",
   "soubor": "index.html",
-  "popis": "Záhonky jako seznam: jeden řádek na místo, hledání a hromadné přiřazení plodiny."
+  "popis": "Záhonky využijí celou šířku: na širší obrazovce dva až tři sloupce, vpravo stav místo prázdna."
 }
