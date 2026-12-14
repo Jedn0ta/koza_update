@@ -1,6 +1,6 @@
 {
-  "cislo": 91,
-  "verze": "v9.1 · 14. 12. 2026",
+  "cislo": 92,
+  "verze": "9.2",
   "soubor": "index.html",
-  "popis": "Ikona zahradního trpaslíka. Záhonky se sbalují — na obrazovku se vejdou tři místo jednoho, detaily jsou pod Víc."
+  "popis": "Záhonky jako seznam: jeden řádek na místo, hledání a hromadné přiřazení plodiny."
 }
